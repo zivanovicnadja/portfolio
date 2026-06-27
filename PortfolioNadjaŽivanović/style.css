@@ -1,0 +1,430 @@
+:root{
+    --boja1: #836e96;
+    --boja2: #fafcd4;
+    --boja3: #B8B8B8;
+    
+
+}
+body, .nav-link{
+    font-family: 'Poppins', sans-serif;
+    color: white;
+   
+    overflow-x:hidden;
+    scroll-behavior: smooth;
+    transition: all 0.4s ease;
+}
+
+h1, h2, h3, h4, h5, h6{
+font-family: 'Poppins', sans-serif;
+font-weight: 700;
+ color: white;
+}
+
+.section-padding{
+    padding: 100px 0;
+}
+
+.section-title{
+    position: relative;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.section-title::after{
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: var(--boja1);
+    border-radius: 2px;
+}
+
+a{
+    text-decoration: none;
+}
+
+.navbar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important; 
+    z-index: 9999 !important;
+    padding: 13px 0;
+    transition: all 0.4s ease;
+    background-color: var(--boja1);
+}
+.navbar-toggler {
+    padding: 0.5rem 0.75rem; 
+    font-size: 1.25rem;    
+}
+
+.navbar-toggler-icon {
+    width: 1.5em;           
+    height: 1.5em;
+    background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+.navbar-brand{
+   font-family: 'Poppins', sans-serif;
+   font-weight: 700;
+   color: var(--boja2) !important;
+   font-size: 28px;
+}
+
+.navbar .nav-link:focus,
+.navbar .nav-link:active,
+.navbar-toggler:focus,
+.navbar-toggler:active{
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+
+}
+
+.nav-link{
+    font-family: inherit !important;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 10px 15px !important;
+    margin: 0 10px;
+    position: relative;
+    color: rgb(254, 255, 249) !important;
+}
+
+.nav-link::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--boja2);
+    transition: all 0.4s ease;
+}
+
+.nav-link:hover::after{
+    width: 100%;
+}
+
+.hero {
+    background: url('assets/img/slika1.png') no-repeat center center / cover;
+    min-height: 70vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero h1{
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--boja2);
+}
+.hero h3{
+    color: rgb(180, 145, 204);
+}
+
+.hero p{
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    color: var(--boja2);
+}
+.hero .btn {
+  
+    padding: 12px 30px !important;
+    border-radius: 8px !important;
+    border: 2px solid !important;
+    font-weight: 600 !important;
+    display: inline-block !important;
+    width: 200px; 
+    text-align: center; 
+}
+
+
+.btn-prvo {
+    background-color: var(--boja2) !important;
+    border-color: var(--boja2) !important;
+    color: var(--boja1) !important;
+}
+
+.btn-prvo:hover {
+    background-color: var(--boja1) !important;
+    border-color: var(--boja1) !important;
+    color: var(--boja2) !important;
+}
+
+.btn-drugo {
+    background-color: var(--boja1) !important;
+    border-color: var(--boja1) !important;
+    color:var(--boja2) !important;
+}
+
+.btn-drugo:hover {
+    background-color: var(--boja2) !important;
+    border-color: var(--boja2) !important;
+    color: white !important;
+}
+
+#o-meni {
+    background-color: var(--boja2) !important;
+}
+
+.slika-border {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    position: relative;
+    z-index: 2;
+}
+
+.col-lg-5.text-center::after {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 35px;
+    right: 5px;
+    bottom: -15px;
+    border: 3px solid #FFFDE7;
+    border-radius: 20px;
+    z-index: 1;
+}
+
+.slika-kartica {
+    background-color: var(--boja1) !important;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 2px solid #FFFDE7;
+}
+
+.slika-kartica:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+.col-lg-5::after,
+.text-center::after,
+header::after,
+.carousel-inner::after {
+    display: none !important;
+    content: none !important;
+}
+
+
+
+#o-meni .slika-border {
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 0 0 9px var(--boja1), 0 10px 20px rgba(0, 0, 0, 0.08);
+    border: 5px solid var(--boja2)
+    
+}
+
+.slika-okvir {
+    display: inline-block; 
+    border: 10px solid var(--boja1);
+    padding: 5px;
+    background-color: var(--boja2);
+    border-radius: 10px; 
+}
+
+.slika-okvir img {
+    max-width: 100%; 
+    height: auto;
+}
+
+#obrazovanje {
+    background-color:var(--boja2) !important; 
+}
+
+.skola-kartica {
+    background-color: var(--boja1);
+    border: 2px solid var(--boja1);  
+  transition: transform 0.3s ease;
+}
+
+.skola-kartica:hover{
+    transform: translateY(-5px);
+    border-color: var(--boja1); 
+}
+
+#obrazovanje .bg-warning {
+    background-color:var(--boja1) !important;
+    color: var(--boja2) !important; 
+}
+
+.linija-ispod-naslova {
+    width: 60px;
+    height: 3px;
+    background-color:var(--boja2);   
+  margin: 10px auto 0 auto;
+}
+.logo-skole-kontejner {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100px;   
+ margin-bottom: 15px;
+}
+
+.logo-skole {
+    max-height: 120px;
+    width: auto;
+    object-fit: contain;
+}
+.skola-kartica h4 {
+    color:var(--boja2) !important; 
+}
+
+
+.skola-kartica h5 {
+    color:var(--boja3) !important; 
+}
+#vestine{
+    background-color:var(--boja2);
+}
+#vestine .container .d-flex {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 15px;
+}
+
+.badge {
+    font-size: 1rem !important;
+    border-radius: 50px !important; 
+    transition: 0.3s;
+}
+.badge:hover {
+    background-color:var(--boja1) !important; 
+    color:var(--boja3) !important;
+    cursor: pointer;
+}
+.linija-ispod-naslova2 {
+    width: 60px;
+    height: 3px;
+    background-color:var(--boja1);   
+  margin: 10px auto 0 auto;
+}
+#projekti{
+    background-color: var(--boja2);
+}
+.linija-ispod-naslova3 {
+    width: 60px;
+    height: 3px;
+    background-color:var(--boja1);   
+  margin: 10px auto 0 auto;
+}
+.projekat-kartica {
+    transition: transform 0.3s ease;
+}
+
+.projekat-kartica:hover {
+    transform: translateY(-10px); 
+}
+
+
+.btn-primary {
+    background-color:var(--boja2) !important; 
+    border: none !important;
+}
+#kontakt{
+    background-color: var(--boja2);
+}
+.form-control {
+    border-radius: 10px !important;
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color:var(--boja1) !important; 
+    box-shadow: 0 0 0 0.2rem rgba(92, 57, 128, 0.26) !important;
+}
+
+.btn-primary {
+    background-color: var(--boja1)!important;
+    border: none !important;
+    padding: 12px !important;
+    border-radius: 10px !important;
+}
+.form-label, .form-control {
+    color: #212529 !important;
+}
+
+
+::placeholder {
+    color: #6c757d !important;
+    opacity: 1;
+}
+
+
+form {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+.linija-ispod-naslova4 {
+    width: 60px;
+    height: 3px;
+    background-color:var(--boja1);   
+  margin: 10px auto 0 auto;
+}
+.footer-ljubicasti {
+    background-color: var(--boja1) !important; 
+    color: white !important;
+    margin-top: 50px;
+    padding-top: 30px !important;
+    padding-bottom: 30px !important;
+}
+
+
+.footer-ljubicasti a {
+    color: rgba(255, 255, 255, 0.8) !important;
+    transition: 0.3s;
+}
+
+.footer-ljubicasti a:hover {
+    color: var(--boja3) !important;
+    text-decoration: none !important;
+}
+section, footer {
+    margin: 0 !important;
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+footer {
+    margin-top: auto !important;
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; 
+}
+
+@media (max-width: 992px) {
+    .skola-kartica { margin-bottom: 20px; }
+    .hero h1 { font-size: 2.5rem !important; }
+}
+
+
+@media (max-width: 576px) {
+    .hero { min-height: 50vh !important; }
+    .hero h1 { font-size: 2rem !important; }
+    .skola-kartica { padding: 15px !important; }
+}
+
+
+@media (max-width: 400px) {
+    .btn-prvo { width: 100%; display: block; margin-bottom: 10px; }
+}
